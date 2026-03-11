@@ -1,0 +1,1 @@
+# listfukkatsukun-lp-static-pages
